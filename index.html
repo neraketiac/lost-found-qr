@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Found This Item? Contact the Owner</title>
+  <style>
+    :root { color-scheme: light; --ink:#111827; --muted:#64748b; --line:#e5e7eb; --bg:#f3f4f6; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; padding:24px 16px; display:grid; place-items:center;
+      background:var(--bg); color:var(--ink); font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+    main { width:min(100%,440px); background:#fff; border:1px solid var(--line); border-radius:24px;
+      padding:28px 22px; box-shadow:0 12px 36px rgba(15,23,42,.08); }
+    .mark { width:54px;height:54px;border-radius:16px;background:#eef2ff;display:grid;place-items:center;
+      margin:0 auto 16px;font-size:27px; }
+    h1 { text-align:center; font-size:25px; line-height:1.15; margin:0 0 8px; letter-spacing:-.5px; }
+    .intro { text-align:center;color:var(--muted);margin:0 auto 24px;max-width:320px; }
+    .actions { display:grid;gap:11px; }
+    a.action { display:flex;align-items:center;gap:13px;padding:14px 15px;border:1px solid var(--line);
+      border-radius:15px;text-decoration:none;color:var(--ink);background:#fff; }
+    a.action:focus-visible { outline:3px solid #93c5fd;outline-offset:2px; }
+    .icon { width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:#f1f5f9;
+      display:grid;place-items:center;font-size:21px; }
+    .copy { min-width:0; }
+    .copy strong { display:block;font-size:15px; }
+    .copy small { display:block;color:var(--muted);font-size:12px;margin-top:2px; }
+    .arrow { margin-left:auto;color:#94a3b8;font-size:22px; }
+    .thanks { text-align:center;color:var(--muted);font-size:12px;margin:22px 0 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">🔎</div>
+    <h1>Found This Item?</h1>
+    <p class="intro">Please help return it to its owner. Choose the easiest way to get in touch. Thank you!</p>
+    <nav class="actions" aria-label="Contact the owner">
+      <a class="action" href="mailto:karencaite@gmail.com?subject=I%20found%20your%20item">
+        <span class="icon" aria-hidden="true">✉️</span>
+        <span class="copy"><strong>Email Owner</strong><small>Send an email</small></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="action" href="sms:+639772345977?body=I%20found%20your%20item.%20Please%20contact%20me.">
+        <span class="icon" aria-hidden="true">💬</span>
+        <span class="copy"><strong>Send SMS</strong><small>Text the owner</small></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="action" href="tel:+639772345977">
+        <span class="icon" aria-hidden="true">📞</span>
+        <span class="copy"><strong>Call Owner</strong><small>Make a phone call</small></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="action" href="https://m.me/karencaite" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">Ⓜ️</span>
+        <span class="copy"><strong>Facebook Messenger</strong><small>Send a Messenger message</small></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="action" href="https://vb.me/+639772345977" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">📱</span>
+        <span class="copy"><strong>Viber</strong><small>Message or call on Viber</small></span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+    </nav>
+    <p class="thanks">Your kindness is appreciated.</p>
+  </main>
+</body>
+</html>
